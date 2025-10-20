@@ -1,0 +1,7 @@
+numpy>=1.21.0
+sympy>=1.12
+scipy>=1.10.0
+sentence-transformers>=2.2.0  # For semantic similarity
+transformers>=4.20.0  # For NLI models
+torch>=1.12.0  # Required by sentence-transformers and transformers
+nltk>=3.8  # For text processing
